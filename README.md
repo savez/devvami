@@ -2,6 +2,13 @@
   <img src="docs/banner.jpg" alt="Devvami" width="100%" />
 </p>
 
+> [!IMPORTANT]
+> **This project has moved to [devbar](https://github.com/savez/devbar)!** 🎉
+>
+> Thanks for being part of the journey — please find the latest updates and new features in the [devbar project](https://github.com/savez/devbar).
+>
+> If you'd like to support the work, consider [sponsoring the project on GitHub](https://github.com/sponsors/savez). 💙
+
 # 🧰 Devvami
 
 <p align="center">
